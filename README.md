@@ -18,3 +18,14 @@ This website provides travel information about Mohenjo-daro, including its histo
 ## Project Author
 Name: Your Name
 Roll Number: 2630483
+## Main Features
+- Responsive website layout
+- Mohenjo-daro history and attractions
+- Visitor information tables
+- Trip planner form
+- Mobile-friendly navigation
+
+## Folder Structure
+- css/ – Stylesheet
+- images/ – Website images
+- screenshots/ – Website screenshots

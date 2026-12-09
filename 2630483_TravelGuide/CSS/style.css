@@ -1,0 +1,445 @@
+/*
+    EXPLORE PAKISTAN - MOHENJO-DARO THEME
+
+    Theme Colours:
+    1. Sandstone Brown: #8B5E3C
+    2. Ancient Beige: #F5EBDD
+    3. Dark Brown: #38251B
+*/
+
+
+/* 1. UNIVERSAL RESET */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* 2. BODY STYLING */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    background-color: #F5EBDD;
+    color: #38251B;
+}
+
+
+/* 3. HEADINGS */
+
+h1, h2, h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #6B3F29;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 2.2rem;
+}
+
+h2 {
+    font-size: 1.7rem;
+}
+
+h3 {
+    font-size: 1.3rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+
+/* 4. HEADER */
+
+header {
+    background-color: #8B5E3C;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    color: white;
+}
+
+
+/* 5. NAVIGATION */
+
+header nav {
+    margin-top: 15px;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+header nav a:hover {
+    color: #FFE0A8;
+    text-decoration: underline;
+}
+
+
+/* 6. PAGE LAYOUT */
+
+.wrapper {
+    display: flex;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 25px auto;
+    padding: 0 15px;
+}
+
+main {
+    flex: 3;
+    width: 100%;
+    max-width: 1200px;
+    margin: 25px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 12px;
+}
+
+.wrapper main {
+    margin: 0;
+    width: auto;
+}
+
+aside {
+    flex: 1;
+    background-color: #E8D8C3;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+
+/* 7. PAGE TITLE - ID SELECTOR */
+
+#page-title {
+    color: #75452C;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+
+/* 8. SECTIONS */
+
+section {
+    margin-bottom: 30px;
+    padding: 10px;
+}
+
+section p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+
+/* 9. CARDS */
+
+.card {
+    padding: 20px;
+    border: 1px solid #D6B99B;
+    border-radius: 10px;
+    margin: 20px 0;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    background-color: #FFF9F1;
+}
+
+
+/* 10. IMAGES */
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+    margin: 15px 0;
+}
+
+figure img {
+    width: 100%;
+}
+
+figcaption {
+    font-style: italic;
+    color: #765A45;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.card img {
+    max-height: 250px;
+    object-fit: cover;
+}
+
+
+/* 11. QUICK FACTS */
+
+aside h2 {
+    margin-bottom: 15px;
+}
+
+aside dt {
+    font-weight: bold;
+    color: #70452D;
+    margin-top: 12px;
+}
+
+aside dd {
+    margin-left: 12px;
+    margin-bottom: 8px;
+}
+
+
+/* 12. LISTS */
+
+ol, ul {
+    margin-left: 30px;
+    margin-bottom: 15px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+
+/* 13. FAQ */
+
+details {
+    background-color: #F5EBDD;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 6px;
+}
+
+summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+
+/* 14. LINKS */
+
+a {
+    color: #804B2C;
+}
+
+a:hover {
+    color: #C06A30;
+    text-decoration: underline;
+}
+
+
+/* 15. TABLE DESIGN */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background-color: white;
+}
+
+caption {
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 12px;
+    color: #6B3F29;
+}
+
+th {
+    background-color: #8B5E3C;
+    color: white;
+    padding: 12px;
+    border: 1px solid #D6B99B;
+}
+
+td {
+    padding: 12px;
+    border: 1px solid #D6B99B;
+    text-align: center;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #F5EBDD;
+}
+
+tfoot {
+    background-color: #E8D8C3;
+    font-weight: bold;
+}
+
+
+/* 16. FORM DESIGN */
+
+form {
+    margin-top: 20px;
+}
+
+fieldset {
+    border: 2px solid #C5A17E;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+legend {
+    font-weight: bold;
+    color: #75452C;
+    padding: 5px 10px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin: 12px 0 5px;
+}
+
+input:not([type="radio"]):not([type="checkbox"]):not([type="range"]),
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #B99B7B;
+    border-radius: 6px;
+    margin-bottom: 12px;
+    font-size: 1rem;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    margin: 8px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border: 2px solid #8B5E3C;
+    background-color: #FFF9F1;
+}
+
+input[type="range"] {
+    width: 100%;
+}
+
+
+/* 17. BUTTONS */
+
+button {
+    background-color: #8B5E3C;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 10px 5px;
+    font-size: 1rem;
+}
+
+button:hover {
+    background-color: #5D3826;
+}
+
+
+/* 18. FOOTER */
+
+footer {
+    background-color: #38251B;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 25px;
+}
+
+footer a {
+    color: #FFE0A8;
+}
+
+address {
+    font-style: normal;
+    margin-bottom: 12px;
+}
+
+
+/* 19. EXTRA UNITS DEMONSTRATION */
+
+/* px unit: border width */
+.card {
+    border-width: 1px;
+}
+
+/* rem unit: heading size */
+h1 {
+    font-size: 2.2rem;
+}
+
+/* em unit: spacing relative to text */
+figcaption {
+    margin-top: 1em;
+}
+
+/* percentage unit: flexible image width */
+img {
+    max-width: 100%;
+}
+
+
+/* 20. RESPONSIVE DESIGN */
+
+@media (max-width: 700px) {
+
+    .wrapper {
+        flex-direction: column;
+    }
+
+    main,
+    aside {
+        width: 100%;
+    }
+
+    header nav a {
+        display: block;
+        margin: 10px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    table {
+        font-size: 0.85rem;
+    }
+
+    th,
+    td {
+        padding: 7px;
+    }
+}
+
+
+/* 21. CSS SPECIFICITY DEMONSTRATION */
+
+p {
+    color: blue;
+}
+
+.special {
+    color: green;
+}
+
+#special {
+    color: red;
+}
+
+/*
+    The ID selector (#special) wins.
+    ID has higher specificity than class and element selectors.
+*/

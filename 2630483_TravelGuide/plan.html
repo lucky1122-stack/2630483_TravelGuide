@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trip Planner | Mohenjo-daro</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body id="top">
+
+    <!-- Header -->
+    <header>
+        <h1>Explore Pakistan</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="visit.html">Visitor Information</a>
+            <a href="plan.html">Trip Planner</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <h2 id="page-title">Plan Your Trip to Mohenjo-daro</h2>
+
+        <p>
+            Complete this form to plan your visit to the historic
+            city of Mohenjo-daro. Enter your details and travel
+            preferences below.
+        </p>
+
+        <form action="plan.html" method="get">
+
+            <!-- FIELDSET 1 -->
+            <fieldset>
+                <legend>Traveller Details</legend>
+
+                <label for="fullname">Full Name:</label>
+                <input
+                    type="text"
+                    id="fullname"
+                    name="fullname"
+                    placeholder="Enter your full name"
+                    required
+                    autofocus>
+
+                <label for="email">Email Address:</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="example@email.com"
+                    required>
+
+                <label for="mobile">Mobile Number:</label>
+                <input
+                    type="tel"
+                    id="mobile"
+                    name="mobile"
+                    placeholder="03XXXXXXXXX"
+                    pattern="03[0-9]{9}"
+                    title="Enter an 11-digit mobile number starting with 03"
+                    required>
+
+                <label for="city">Departure City:</label>
+                <input
+                    type="text"
+                    id="city"
+                    name="city"
+                    list="cities"
+                    placeholder="Select or enter your city">
+
+                <datalist id="cities">
+                    <option value="Karachi">
+                    <option value="Lahore">
+                    <option value="Islamabad">
+                    <option value="Hyderabad">
+                    <option value="Sukkur">
+                    <option value="Larkana">
+                </datalist>
+
+                <label for="travellers">Number of Travellers:</label>
+                <input
+                    type="number"
+                    id="travellers"
+                    name="travellers"
+                    min="1"
+                    max="12"
+                    value="1">
+
+                <label for="date">Arrival Date:</label>
+                <input
+                    type="date"
+                    id="date"
+                    name="date"
+                    min="2026-12-09"
+                    required>
+
+                <label for="time">Arrival Time:</label>
+                <input
+                    type="time"
+                    id="time"
+                    name="time">
+
+            </fieldset>
+
+            <!-- FIELDSET 2 -->
+            <fieldset>
+                <legend>Trip Preferences</legend>
+
+                <p>Choose Your Trip Type:</p>
+
+                <input
+                    type="radio"
+                    id="solo"
+                    name="triptype"
+                    value="Solo"
+                    checked>
+                <label for="solo">Solo</label>
+
+                <input
+                    type="radio"
+                    id="family"
+                    name="triptype"
+                    value="Family">
+                <label for="family">Family</label>
+
+                <input
+                    type="radio"
+                    id="friends"
+                    name="triptype"
+                    value="Friends">
+                <label for="friends">Friends</label>
+
+                <label for="transport">Select Transport:</label>
+
+                <select id="transport" name="transport">
+
+                    <optgroup label="By Road">
+                        <option value="Car" selected>Car</option>
+                        <option value="Bus">Bus</option>
+                        <option value="Taxi">Taxi</option>
+                    </optgroup>
+
+                    <optgroup label="By Air or Rail">
+                        <option value="Train">Train</option>
+                        <option value="Airplane">Airplane</option>
+                    </optgroup>
+
+                </select>
+
+                <p>Choose Activities:</p>
+
+                <input
+                    type="checkbox"
+                    id="photography"
+                    name="activities"
+                    value="Photography">
+                <label for="photography">Photography</label>
+
+                <input
+                    type="checkbox"
+                    id="food"
+                    name="activities"
+                    value="Food Tour">
+                <label for="food">Food Tour</label>
+
+                <input
+                    type="checkbox"
+                    id="history"
+                    name="activities"
+                    value="History Walk">
+                <label for="history">History Walk</label>
+
+                <input
+                    type="checkbox"
+                    id="shopping"
+                    name="activities"
+                    value="Shopping">
+                <label for="shopping">Shopping</label>
+
+                <label for="budget">Budget Per Person (PKR):</label>
+                <input
+                    type="range"
+                    id="budget"
+                    name="budget"
+                    min="5000"
+                    max="100000"
+                    step="5000"
+                    value="30000">
+
+                <label for="requests">Special Requests:</label>
+                <textarea
+                    id="requests"
+                    name="requests"
+                    rows="5"
+                    cols="35"
+                    maxlength="250"
+                    placeholder="Write your special requests here..."></textarea>
+
+                <input
+                    type="checkbox"
+                    id="agreement"
+                    name="agreement"
+                    value="Yes"
+                    required>
+                <label for="agreement">
+                    I agree to be contacted.
+                </label>
+
+            </fieldset>
+
+            <!-- BUTTONS -->
+            <button type="submit">Send Plan</button>
+            <button type="reset">Clear</button>
+
+        </form>
+
+        <p><a href="#top">Back to Top</a></p>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <address>
+            Explore Pakistan<br>
+            Sindh, Pakistan<br>
+            Email:
+            <a href="mailto:info@example.com">info@example.com</a>
+        </address>
+
+        <p>Image credits: No images used on this page.</p>
+
+        <p>&copy; 2026 Explore Pakistan. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+</html>
